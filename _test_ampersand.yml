@@ -1,0 +1,5 @@
+# Test file with & character
+name: &name "Junteng Liu"
+description: &description "First-year PhD candidate"
+twitter:
+  username: &twitter
